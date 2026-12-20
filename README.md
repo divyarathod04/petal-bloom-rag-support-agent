@@ -73,10 +73,8 @@ Ran `python -m pytest -v` on `tests/test_rag.py` -> **8/8 tests passed**:
    ```
 
 ## Screenshots
-- *Not yet captured locally.* (Recommended: run `streamlit run app.py` and capture 2–3 screenshots for `screenshots/`.)
+<img width="1920" height="2606" alt="image" src="https://github.com/user-attachments/assets/c32a8bb8-b49d-4e96-8959-7a3b96ccb985" />
 
-## Demo Link
-- *Runs locally via Streamlit (not deployed to a public URL).*
 
 ## Project Status
 **Completed Local Prototype (8/8 Automated Tests Passing; Not Publicly Deployed)**
